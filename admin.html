@@ -432,7 +432,22 @@ document.getElementById('artBody').innerHTML = '';
       document.getElementById('artImageURL').value = a.imageURL || '';
       document.getElementById('artVideoURL').value = a.videoURL || '';
       document.getElementById('artBreaking').checked = a.breaking || false;
-      document.getElementById('artFeatured').checked = a.featured || false;
+            document.getElementById('artFeatured').checked = a.featured || false;
+      document.getElementById('artPhotoCredit').value = a.photoCredit || '';
+
+      const isExc = a.exclusive === true;
+      document.getElementById('artExclusive').checked = isExc;
+      document.getElementById('categoryField').style.display = isExc ? 'none' : 'block';
+      document.getElementById('exclusiveNote').style.display = isExc ? 'block' : 'none';
+
+      document.getElementById('scheduleField').style.display = a.status === 'scheduled' ? 'block' : 'none';
+      if (a.scheduledAt) {
+        const sd = new Date(a.scheduledAt);
+        sd.setMinutes(sd.getMinutes() - sd.getTimezoneOffset());
+        document.getElementById('artScheduleTime').value = sd.toISOString().slice(0, 16);
+      } else {
+        document.getElementById('artScheduleTime').value = '';
+      }
 
       // Show image preview if URL exists
       if (a.imageURL) {
