@@ -577,6 +577,14 @@ window.publishArticle = async () => {
 
   const videoURL =
     document.getElementById('artVideoURL')?.value.trim() || '';
+    const photoCredit =
+    document.getElementById('artPhotoCredit')?.value.trim() || '';
+
+  const exclusive =
+    document.getElementById('artExclusive')?.checked || false;
+
+  const scheduleTime =
+    document.getElementById('artScheduleTime')?.value || '';
 
 
   const breaking =
