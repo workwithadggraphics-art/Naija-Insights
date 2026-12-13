@@ -601,7 +601,7 @@ window.publishArticle = async () => {
 
   if (
     !title ||
-    !category ||
+    (!exclusive && !category) ||
     !author ||
     !bodyText
   ) {
