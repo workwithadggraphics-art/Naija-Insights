@@ -666,9 +666,14 @@ window.publishArticle = async () => {
 
         imageURL,
         videoURL,
+        photoCredit,
         status,
         breaking,
         featured,
+        exclusive,
+        scheduledAt: status === 'scheduled' && scheduleTime
+          ? new Date(scheduleTime).toISOString()
+          : null,
 
         readTime: calculatedReadTime
       }
