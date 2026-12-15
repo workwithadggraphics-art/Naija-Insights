@@ -3,19 +3,28 @@ const BANNER_SECONDS = 5; // how long each banner stays on screen
 
 const SITE_BANNERS = [
   {
-    img: '/banners/promo1.jpg',
+    img: '/banners/design1.jpg',
     mobile: '',                 // optional mobile image, e.g. '/banners/promo1-mobile.jpg'
-    link: 'exclusives.html',    // optional
-    alt: 'Read Naija Insights Exclusives',
+    link: 'index.html',    // optional
+    alt: 'Stay Updated',
     slot: 'both',               // 'home', 'article' or 'both'
     from: '',                   // optional start date, e.g. '2026-12-20'
     to: ''                      // optional end date, e.g. '2026-12-31'
   },
   {
-    img: '/banners/promo2.jpg',
+    img: '/banners/design2.jpg',
     mobile: '',
-    link: 'videos.html',
-    alt: 'Watch Naija Insights TV',
+    link: 'article.html',
+    alt: 'Read Latest News',
+    slot: 'both',
+    from: '',
+    to: ''
+  },
+ {
+    img: '/banners/design3.jpg',
+    mobile: '',
+    link: 'article.html',
+    alt: 'Read Latest News',
     slot: 'both',
     from: '',
     to: ''
