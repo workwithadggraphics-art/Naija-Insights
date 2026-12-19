@@ -1,12 +1,12 @@
 // Popup flyers: edit this list to add, change or remove popups
 const SITE_POPUPS = [
   {
-    id: 'anniversary',          // unique name, used to remember who has seen it
-    img: '/popups/anniversary.jpg',
+    id: 'christmas',          // unique name, used to remember who has seen it
+    img: '/popups/christmas.jpeg',
     link: '',                   // optional: where the flyer goes when tapped
-    alt: 'Naija Insights anniversary',
-    from: '11-10',              // 'MM-DD' repeats every year, 'YYYY-MM-DD' is one time
-    to: '11-11',
+    alt: 'Merry Christmas from Naijainsights',
+    from: '12-25',              // 'MM-DD' repeats every year, 'YYYY-MM-DD' is one time
+    to: '12-26',
     show: 'daily',              // 'daily', 'once' (once per year) or 'always'
     delay: 2,                   // seconds before it appears
     pages: ['home']             // 'home' and/or 'article'
