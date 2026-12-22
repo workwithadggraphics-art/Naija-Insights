@@ -7,7 +7,7 @@ const SITE_POPUPS = [
     alt: 'Merry Christmas from Naijainsights',
     from: '12-25',              // 'MM-DD' repeats every year, 'YYYY-MM-DD' is one time
     to: '12-26',
-    show: 'daily',              // 'daily', 'once' (once per year) or 'always'
+    show: 'always',              // 'daily', 'once' (once per year) or 'always'
     delay: 2,                   // seconds before it appears
     pages: ['home']             // 'home' and/or 'article'
   }
