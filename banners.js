@@ -8,8 +8,8 @@ const SITE_BANNERS = [
     link: 'index.html',    // optional
     alt: 'Merry Christmas',
     slot: 'both',               // 'home', 'article' or 'both'
-    from: '',                   // optional start date, e.g. '2026-12-20'
-    to: ''                      // optional end date, e.g. '2026-12-31'
+    from: '2026-12-25',                   // optional start date, e.g. '2026-12-20'
+    to: '2026-12-26'                      // optional end date, e.g. '2026-12-31'
   },
   {
     img: '/banners/design1.jpg',
