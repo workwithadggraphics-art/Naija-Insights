@@ -2,7 +2,7 @@
 const BANNER_SECONDS = 5; // how long each banner stays on screen
 
 const SITE_BANNERS = [
-{
+  {
     img: '/banners/xmasbanner.jpeg',
     mobile: '',                 // optional mobile image, e.g. '/banners/promo1-mobile.jpg'
     link: 'index.html',    // optional
