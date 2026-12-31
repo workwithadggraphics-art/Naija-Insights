@@ -3,12 +3,12 @@ const BANNER_SECONDS = 5; // how long each banner stays on screen
 
 const SITE_BANNERS = [
   {
-    img: '/banners/xmasbanner.jpeg',
+    img: '/banners/njnewyearbanner.jpeg',
     mobile: '',                 // optional mobile image, e.g. '/banners/promo1-mobile.jpg'
     link: 'index.html',    // optional
-    alt: 'Merry Christmas',
+    alt: 'Happy new year',
     slot: 'both',               // 'home', 'article' or 'both'
-    from: '',                   // optional start date, e.g. '2026-12-20'
+    from: '2027-01-01',                   // optional start date, e.g. '2026-12-20'
     to: ''                      // optional end date, e.g. '2026-12-31'
   },
   {
