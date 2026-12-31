@@ -1,12 +1,12 @@
 // Popup flyers: edit this list to add, change or remove popups
 const SITE_POPUPS = [
   {
-    id: 'new yesr',          // unique name, used to remember who has seen it
+    id: 'new year',          // unique name, used to remember who has seen it
     img: '/popups/ninewyearpp.jpeg',
     link: '',                   // optional: where the flyer goes when tapped
     alt: 'Happy new year from Naijainsights',
-    from: '01-01',              // 'MM-DD' repeats every year, 'YYYY-MM-DD' is one time
-    to: '01-03',
+    from: '2027-01-01',              // 'MM-DD' repeats every year, 'YYYY-MM-DD' is one time
+    to: '2027-01-03',
     show: 'always',              // 'daily', 'once' (once per year) or 'always'
     delay: 2,                   // seconds before it appears
     pages: ['home']             // 'home' and/or 'article'
