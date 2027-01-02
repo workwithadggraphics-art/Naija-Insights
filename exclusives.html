@@ -422,5 +422,6 @@
   function closeNav(){const n=document.getElementById('mobileNav');n.classList.remove('open');setTimeout(()=>n.style.display='none',300);document.body.style.overflow='';}
   function closeNavOutside(e){if(e.target===document.getElementById('mobileNav'))closeNav();}
 </script>
+<script>document.querySelectorAll('.js-year').forEach(function(e){e.textContent=new Date().getFullYear();});</script>
 </body>
 </html>
