@@ -50,8 +50,8 @@ const SITE_POPUPS = [
     '.pf-overlay.pf-on{opacity:1;}' +
     '.pf-box{display:flex;flex-direction:column;align-items:center;gap:18px;transform:scale(.88) translateY(14px);transition:transform .35s cubic-bezier(.2,1.2,.4,1);}' +
     '.pf-on .pf-box{transform:none;}' +
-    '.pf-card{display:block;border-radius:22px;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.5);line-height:0;}' +
-    '.pf-card img{display:block;width:auto;height:auto;max-width:min(88vw,420px);max-height:calc(100vh - 150px);}' +
+    '.pf-card{display:block;border-radius:26px;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.5);line-height:0;}' +
+    '.pf-card img{display:block;width:auto;height:auto;max-width:min(68vw,420px);max-height:calc(100vh - 150px);}' +
     '.pf-close{width:46px;height:46px;border-radius:50%;border:2px solid rgba(255,255,255,.9);background:rgba(0,0,0,.35);color:#fff;font-size:1.2rem;cursor:pointer;display:flex;align-items:center;justify-content:center;}' +
     '@media (prefers-reduced-motion:reduce){.pf-overlay,.pf-box{transition:none;}}';
   document.head.appendChild(css);
